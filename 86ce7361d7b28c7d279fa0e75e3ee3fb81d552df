@@ -1,0 +1,53 @@
+packages/offchain/src/utils.ts
+  2634c1324126ea49 4,7,9,13,16
+packages/offchain/src/counter.test.ts
+  2634c1324126ea49 1,10,12,15,21,33-34,38
+packages/contracts/public_registry/src/test.nr
+  2634c1324126ea49 1,5,9-11,13-15
+packages/contracts/public_registry/Nargo.toml
+  2634c1324126ea49 2
+packages/web/tests/e2e/global-setup.ts
+  2634c1324126ea49 23,43
+Nargo.toml
+  2634c1324126ea49 3
+packages/web/tests/e2e/counter.spec.ts
+  2634c1324126ea49 3,11,23-25,27-28,32-35,37-39
+packages/web/src/App.tsx
+  2634c1324126ea49 8
+README.md
+  2634c1324126ea49 1,3,12,42
+packages/offchain/src/bot/handler.ts
+  2634c1324126ea49 4-5,7,9,11
+packages/offchain/scripts/deploy.ts
+  2634c1324126ea49 8,13,17,21,30,39,52-54,56,61,71
+packages/contracts/public_registry/src/main.nr
+  2634c1324126ea49 5,7,9
+package.json
+  2634c1324126ea49 2
+packages/web/src/components/CounterDisplay.tsx
+  2634c1324126ea49 6,10,20,25,30,33,41,46,48,57,68,75-76,78-79,83-84,108,113
+packages/offchain/src/bot/index.ts
+  2634c1324126ea49 8,17,21,47,49,54-55,57,64,73
+packages/web/.env.example
+  2634c1324126ea49 4,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.17",
+  "base_commit_sha": "86ce7361d7b28c7d279fa0e75e3ee3fb81d552df",
+  "prompts": {
+    "2634c1324126ea49": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f5dce008-f680-42c8-825a-af1f150f6a98",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "xorsal <zorzal@wonderland.xyz>",
+      "messages": [],
+      "total_additions": 98,
+      "total_deletions": 259,
+      "accepted_lines": 96,
+      "overriden_lines": 0
+    }
+  }
+}
